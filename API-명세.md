@@ -21,7 +21,7 @@ baseurl : ?
 |회원 정보 조회|get|/users/:id|||User|
 |회원 정보 수정|fetch|/users/:id||nickname?, password?|User|
 
-## Dto
+# Dto
 User : { email, nickname}
 UserToken : { email, nickname, token }
 
