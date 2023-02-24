@@ -1,6 +1,6 @@
 
 ## commit rule 
-- branch 1개 commit 3개이하  
+branch 1개 commit 3개이하  
 
 
 ```
