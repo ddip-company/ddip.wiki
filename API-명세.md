@@ -13,8 +13,8 @@ baseurl : ?
 
 |설명|method|url|querystring|body|response|
 |---|--|-------|-----|----|--------|
-|회원 가입 시도|post(form-data?)|/auth/signup||email, password, nickname||
-|로그인|post(form-data?)|/auth/signin||email, password|UserToken|
+|회원 가입 시도|post|/auth/signup||email, password, nickname||
+|로그인|post|/auth/login||email, password|UserToken|
 |로그아웃( 클라이언트에서 jwt 삭제)||||||
 |회원 탈퇴|delete|/users|email, password|||
 |인증번호로 가입 확정|patch|/auth/confirm|email, authNumber||boolean|
