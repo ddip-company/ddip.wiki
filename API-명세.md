@@ -40,6 +40,7 @@ UserToken : { email, nickname, token }
 
 # Dto
 MeetingRequest
+```
 {
 	"title":"제목",
 	"description":"설명",
@@ -54,8 +55,9 @@ MeetingRequest
   "meetingAt" : "2023-05-25T00:00:00" ,
 	"numberOfPeople" : 12
 }
-
+```
 MeetingResonse
+```
 {
 	"id": 1,
 	"owner": {
@@ -76,3 +78,4 @@ MeetingResonse
 	"meetingAt": "2023-05-25T00:00:00",
 	"numberOfPeople": 12
 }
+```
