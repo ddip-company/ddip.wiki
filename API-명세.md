@@ -32,10 +32,10 @@ UserToken : { email, nickname, token }
 
 # 번개
 
-|설명|method|url|querystring|body|response|
+|설명|header|method|url|querystring|body|response|
 |---|--|-------|-----|----|--------|
-|번개생성|post|/meeting||MeetingRequest||
-|번개 리스트 조회|get|meeting||| [MeetingResonse] |
+|번개생성| Authorization : Bearer {로그인시 받은 jwt} |post|/meeting||MeetingRequest||
+|번개 리스트 조회||get|meeting||| [MeetingResonse] |
 
 
 # Dto
