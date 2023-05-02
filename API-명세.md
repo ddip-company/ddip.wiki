@@ -28,3 +28,51 @@ UserToken : { email, nickname, token }
 
 
 
+
+
+# 번개
+
+|설명|method|url|querystring|body|response|
+|---|--|-------|-----|----|--------|
+|번개생성|post|/meeting||MeetingRequest||
+|번개 리스트 조회|get|meeting||| [MeetingResonse] |
+
+
+# Dto
+MeetingRequest
+{
+	"title":"제목",
+	"description":"설명",
+	"address": {
+		"country" : "한국",
+		"city" : "서울",
+		"state" : "성동구",
+		"street" : "성수일로",
+		"zipCode" : "1234",
+		"detail" : "303호"
+	},
+  "meetingAt" : "2023-05-25T00:00:00" ,
+	"numberOfPeople" : 12
+}
+
+MeetingResonse
+{
+	"id": 1,
+	"owner": {
+		"id": 1,
+		"email": "dltntnqo@naver.com",
+		"nickname": "soob"
+	},
+	"title": "제목",
+	"description": "설명",
+	"location": {
+		"country": "한국",
+		"city": "서울",
+		"state": "성동구",
+		"street": "성수일로",
+		"zipCode": "1234",
+		"detail": "303호"
+	},
+	"meetingAt": "2023-05-25T00:00:00",
+	"numberOfPeople": 12
+}
