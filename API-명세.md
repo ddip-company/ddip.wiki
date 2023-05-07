@@ -36,6 +36,7 @@ UserToken : { email, nickname, token }
 |---|-----|--|-------|-----|----|--------|
 |번개생성| Authorization : Bearer {jwt} |post|/meeting||MeetingRequest||
 |번개 리스트 조회||get|meeting||| [MeetingResonse] |
+|번개 검색||get|meeting/search|size : number, page: number, keyword: string|||
 
 
 # Dto
