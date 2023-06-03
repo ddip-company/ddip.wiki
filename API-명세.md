@@ -53,8 +53,9 @@ MeetingRequest
 		"zipCode" : "1234",
 		"detail" : "303호"
 	},
-  "meetingAt" : "2023-05-25T00:00:00" ,
-	"numberOfPeople" : 12
+        "openChat" : "openchatUrl",
+	"meetingAt" : "2023-07-01T13:58:02",
+	"numberOfRecruits" : 10
 }
 ```
 MeetingResonse
@@ -77,6 +78,8 @@ MeetingResonse
 		"detail": "303호"
 	},
 	"meetingAt": "2023-05-25T00:00:00",
-	"numberOfPeople": 12
+        "createdAt": "2023-06-03T03:08:48.991422",
+	"numberOfRecruits": 10,
+	"numberOfParticipants": 0
 }
 ```
