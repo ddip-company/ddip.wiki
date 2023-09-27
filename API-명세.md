@@ -37,7 +37,7 @@ UserToken : { email, nickname, token }
 |번개 생성| Authorization : Bearer {jwt} |post|/meeting||MeetingRequest||
 |번개 리스트 조회||get|meeting||| [MeetingResonse] |
 |번개 검색||get|meeting/search|size : number, page: number, keyword: string, country: string, city: string, state: string, street: string, zipCode: string, detail: string|||
-|번개 수정| Authorization : Bearer {jwt} |put|/meeting/{meetingId}||||
+|번개 수정| Authorization : Bearer {jwt} |put|/meeting/{meetingId}|| MeetingRequest ||
 |번개 삭제| Authorization : Bearer {jwt} |delete|/meeting/{meetingId}||||
 
 # Dto
@@ -54,9 +54,9 @@ MeetingRequest
 		"zipCode" : "1234",
 		"detail" : "303호"
 	},
-        "openChat" : "openchatUrl",
-	"meetingAt" : "2023-07-01T13:58:02",
-	"numberOfRecruits" : 10
+        "meetingAt" : "2023-05-25T00:00:00" ,
+	"openChat": "openChat",
+	"numberOfRecruits" : 12
 }
 ```
 MeetingResonse
