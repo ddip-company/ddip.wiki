@@ -19,8 +19,8 @@ baseurl : ?
 |회원 탈퇴|delete|/auth/withdraw||email, password||
 |인증번호로 가입 확정|patch|/auth/confirm||email, authNumber|boolean|
 |회원 정보 조회|get|/users/:id|||User|
-|회원 정보 수정|fetch|/users/:id||nickname?, password?|boolean|
-|닉네임으로 회원 정보 조회|get|/auth/users|nickname||User|
+|회원 정보 수정|fetch|/users||nickname?, password?, emoji? |boolean|
+|닉네임으로 회원 정보 조회|get|/users|nickname||User|
 
 # Dto
 User : { email, nickname}
