@@ -35,9 +35,11 @@ UserToken : { email, nickname, token }
 |설명|header|method|url|querystring|body|response|
 |-------------|-----|--|-------|--------------------|-----------|--------|
 |번개 생성| Authorization : Bearer {jwt} |post|/meeting||MeetingRequest||
-|번개 리스트 조회||get|meeting||| [MeetingResonse] |
-|번개 검색||get|meeting/search|size : number, page: number, keyword: string, country: string, city: string, state: string, street: string, zipCode: string, detail: string|||
+|번개 리스트 조회| |get|meeting||| [MeetingResonse] |
+|번개 검색| |get|meeting/search|size : number, page: number, keyword: string, country: string, city: string, state: string, street: string, zipCode: string, detail: string|||
 |번개 수정| Authorization : Bearer {jwt} |put|/meeting/{meetingId}|| MeetingRequest ||
+|번개 참가| Authorization : Bearer {jwt} |post|/meeting/{meetingId}/participate|| ||
+|번개 떠나기| Authorization : Bearer {jwt} |post|/meeting/{meetingId}/leave|| ||
 |번개 삭제| Authorization : Bearer {jwt} |delete|/meeting/{meetingId}||||
 
 # Dto
