@@ -1,1 +1,5 @@
 ### [API 명세](https://github.com/ddip-company/ddip/wiki/API-%EB%AA%85%EC%84%B8)
+### [User Story](https://github.com/ddip-company/ddip/wiki/User-Story)
+### [이벤트스토밍](https://github.com/ddip-company/ddip/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8%EC%8A%A4%ED%86%A0%EB%B0%8D)
+### [Figma ‐ 프로젝트 초기 시안](https://github.com/ddip-company/ddip/wiki/%08Figma-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B4%88%EA%B8%B0-%EC%8B%9C%EC%95%88)
+### [Git Convention Type](https://github.com/ddip-company/ddip/wiki/%08Git-Convention-Type)
