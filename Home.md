@@ -1,2 +1,2 @@
 
-![logo](https://github.com/ddip-company/ddip/assets/104331117/62291845-83ad-44dd-9f7b-6704b461e7ac)
+![logo](https://github.com/ddip-company/ddip/assets/104331117/4952abc3-78a2-4d0d-b44d-94cf3492c389)
